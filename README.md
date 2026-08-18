@@ -1,0 +1,1 @@
+ContractX 1094 is a specialized engineering tool designed to simplify the process of searching and reviewing contract items by item number or part of the item description in both Arabic and English, based on SECO 2026 Unified Contract.It also includes a cost calculator for calculating costs related to the Asbuilt, with the ability to share the calculated results with others.
